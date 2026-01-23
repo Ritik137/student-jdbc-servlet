@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="https://jakarta.ee/xml/ns/jakartaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee
+         https://jakarta.ee/xml/ns/jakartaee/web-app_6_0.xsd"
+         version="6.0">
+
+  <welcome-file-list>
+    <welcome-file>student-form.jsp</welcome-file>
+  </welcome-file-list>
+
+  <servlet>
+    <servlet-name>SetupServlet</servlet-name>
+    <servlet-class>com.ritik.app.web.SetupServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>SetupServlet</servlet-name>
+    <url-pattern>/setup</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>StudentCreateServlet</servlet-name>
+    <servlet-class>com.ritik.app.web.StudentCreateServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>StudentCreateServlet</servlet-name>
+    <url-pattern>/student/create</url-pattern>
+  </servlet-mapping>
+
+</web-app>
