@@ -9,22 +9,4 @@
     <welcome-file>student-form.jsp</welcome-file>
   </welcome-file-list>
 
-  <servlet>
-    <servlet-name>SetupServlet</servlet-name>
-    <servlet-class>com.ritik.app.web.SetupServlet</servlet-class>
-  </servlet>
-  <servlet-mapping>
-    <servlet-name>SetupServlet</servlet-name>
-    <url-pattern>/setup</url-pattern>
-  </servlet-mapping>
-
-  <servlet>
-    <servlet-name>StudentCreateServlet</servlet-name>
-    <servlet-class>com.ritik.app.web.StudentCreateServlet</servlet-class>
-  </servlet>
-  <servlet-mapping>
-    <servlet-name>StudentCreateServlet</servlet-name>
-    <url-pattern>/student/create</url-pattern>
-  </servlet-mapping>
-
 </web-app>
